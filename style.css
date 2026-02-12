@@ -27,7 +27,7 @@ border:none;
 border-radius: 10px;
 margin-bottom: 15px;
 background: #1c3e4b;
-color: rgb(255, 0, 0);
+color: hwb(60 5% 23% / 0.871);
 }
 
 .buttons{
